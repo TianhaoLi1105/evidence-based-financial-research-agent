@@ -12,6 +12,20 @@ I built it to explore how an LLM can answer financial questions using retrieved 
 
 ---
 
+## Example workflow
+
+After [Quick Start](#quick-start), open the AI chat and ask: **"Is AAPL expensive right now?"**
+
+The valuation check compares the stock with industry peers and its 52-week price position. Key numbers carry source attribution; unavailable values are shown as N/A.
+
+Results depend on the model and available data providers. Verify figures and dates against the underlying sources before drawing conclusions.
+
+**Evaluation scope:** The 54-question evaluation checks exact tool routing; it does not establish the factual or numerical accuracy of the analysis. See [evaluation details](docs/EVALUATION.md).
+
+[Screenshots](#screenshots) | [Architecture](#architecture) | [Testing](#testing)
+
+---
+
 ## Highlights
 
 ### Market Analytics
